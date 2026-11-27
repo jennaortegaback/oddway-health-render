@@ -1,0 +1,12 @@
+# Blueprint for a Render Static Site.
+# Publish directory is the repo root (this folder). No build step.
+# The onrender.com hostname follows the service name. If "oddway-health"
+# is taken, rename the service and update robots.txt, sitemap.xml and
+# the contact form fallback URL.
+services:
+  - type: web
+    name: oddway-health
+    runtime: static
+    branch: main
+    buildCommand: ""
+    staticPublishPath: .
